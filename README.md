@@ -65,7 +65,7 @@ Seluruh anggota bekerja secara setara (*flat teamwork*). Bagian **Core Lexer, AS
 |---|---|---|---|---|
 | 1 | `2802495051` | **Yasin Taryaqil Aghyar** | Restrukturisasi Repo, `src/lexer.py`, `src/ast_nodes.py`, & `src/parser.py` (PLY Yacc Syntax Analyzer) | **Selesai** |
 | 2 | `2802438754` | **Nathasa Bintang Kayesa** | `src/exec_statements.py` (Evaluator `print`/`cat` — Kasus 1) & Laporan PDF (`docs/LAPORAN_PROJECT2.md`) | Template siap diisi |
-| 3 | `2802521932` | **Athallah Rafif Rijal Belvana** | `src/exec_expressions.py` (Evaluator `<-`, `+ - * / %%` — Kasus 2) & Console CLI `rscript.py` (Score Max 90) | Template siap diisi |
+| 3 | `2802521932` | **Athallah Rafif Rijal Belvana** | `src/exec_expressions.py` (Evaluator `<-`, `+ - * / %%` — Kasus 2) & Console CLI `rscript.py` (Score Max 90) | **Selesai** |
 | 4 | `2802431395` | **Samuel Tristan Ryansyah** | `src/exec_control_flow.py` (Evaluator `if/else`, `while`, perbandingan — Kasus 3 & 4) & Video Presentasi (Max 8 menit) | Template siap diisi |
 | 5 | `2802515261` | **Early Achiril Putra** | **Streamlit Web App** `app.py` (Score Max 100) & Unit Tests (`tests/test_interpreter.py`) | Template siap diisi |
 

@@ -46,7 +46,7 @@ Batas Pengumpulan: **10 Januari 2027** (`johannes.simatupang@binus.ac.id`) | Vid
 |---|---|---|
 | **Yasin Taryaqil Aghyar** (`2802495051`) | `src/lexer.py`, `src/ast_nodes.py`, `src/parser.py` (PLY Lex & Yacc Syntax Analyzer) | **Selesai** |
 | **Nathasa Bintang Kayesa** (`2802438754`) | `src/exec_statements.py` (`print` & `cat` — Kasus 1) & `docs/LAPORAN_PROJECT2.md` | Template siap diisi |
-| **Athallah Rafif Rijal Belvana** (`2802521932`) | `src/exec_expressions.py` (`<-`, `+ - * / %%` — Kasus 2) & `rscript.py` (Console CLI — Max 90) | Template siap diisi |
+| **Athallah Rafif Rijal Belvana** (`2802521932`) | `src/exec_expressions.py` (`<-`, `+ - * / %%` — Kasus 2) & `rscript.py` (Console CLI — Max 90) | **Selesai** |
 | **Samuel Tristan Ryansyah** (`2802431395`) | `src/exec_control_flow.py` (`if/else`, `while`, perbandingan — Kasus 3 & 4) & Video Presentasi (Max 8m) | Template siap diisi |
 | **Early Achiril Putra** (`2802515261`) | `app.py` (**Streamlit Web UI — Max 100**) & `tests/test_interpreter.py` | Template siap diisi |
 
