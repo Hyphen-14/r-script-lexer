@@ -34,6 +34,7 @@ build/
 dist/
 *.egg-info/
 
-# Local lecture / assignment PDFs
-CompTechGroupAssignment-Project1-2026.pdf
+# Local lecture PDFs & submission archives
+CompTechGroupAssignment-*.pdf
 HandsOn_Build_Lexer_Joh_2026.pdf
+source_code.zip
